@@ -1,0 +1,505 @@
+<!doctype html>
+<html lang="es">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MUSEO DE BELLAS ARTES</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+  <link rel="icon" href="./imagenes/favicon.svg" sizes="any">
+</head>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+  integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+
+<body>
+  <nav class="navbar navbar-expand-lg navbar-dark bg-black px-3 px-lg-4">
+    <div class="container-fluid">
+
+      <a href="index.html" class="navbar-brand d-flex align-items-center gap-2">
+
+        <span class="fw-bold fs-1" style="color: #a9443e;">
+          M
+        </span>
+
+        <span class="fw-bold fs-5">
+          BELLAS ARTES
+        </span>
+      </a>
+
+
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavAltMarkup">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse justify-content-end" id="navbarNavAltMarkup">
+
+        <div class="navbar-nav gap-lg-3 text-uppercase fw-bold">
+
+          <a class="nav-link text-white" href="index.html">INICIO</a>
+
+          <a class="nav-link active" style="color: #f5df32;" href="coleccion.html">COLECCIÓN</a>
+
+          <a class="nav-link text-white" href="agenda.html">AGENDA</a>
+
+          <a class="nav-link text-white" href="actividades.html">ACTIVIDADES</a>
+
+          <a class="nav-link text-white" href="tienda.html">TIENDA</a>
+
+          <a class="nav-link text-white" href="videos.html">VIDEOS</a>
+
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!--  PORTADA  -->
+
+  <header id="inicio" class="container-fluid p-0">
+
+    <div class="d-flex align-items-center text-white px-4 px-lg-5" style="
+    min-height:350px;
+    background-size:cover;
+    background-position:center;
+    background-color:#000000;
+    ">
+
+      <div class="container">
+
+        <p class="fw-bold small">
+          MUSEO NACIONAL DE BELLAS ARTES / BUENOS AIRES
+        </p>
+
+        <h1 class="display-1 fw-bold lh-1">
+          COLECCIÓN<span style="color:#f5e936;">.</span>
+        </h1>
+
+        <p class="fs-5" style="max-width:450px;">
+          Un recorrido por más de 12.000 obras que abarcan
+          el arte argentino e internacional, desde el siglo XIV
+          hasta la actualidad.
+        </p>
+
+      </div>
+
+    </div>
+
+  </header>
+
+  <!--  EXPLORAR COLECCION  -->
+
+
+  <section id="coleccion" class="container-fluid py-5" style="padding-left: 6%; padding-right: 6%;">
+
+
+    <div class="row align-items-center mb-4">
+
+      <div class="col-lg-6">
+
+        <h2 class="display-4 fw-bold lh-1">
+          EXPLORÁ<br>
+          LA COLECCIÓN
+        </h2>
+
+      </div>
+
+      <div class="col-lg-6">
+
+        <p class="fs-5">
+          Conocé nuestras principales áreas y descubrí
+          la diversidad de obras, artistas y movimientos
+          que forman parte del museo.
+        </p>
+
+      </div>
+    </div>
+
+    <!-- ARTE ARGENTINO -->
+
+    <div class="row g-3 mb-4">
+
+      <div class="col-lg-7">
+
+        <div class="row g-0 h-100">
+
+          <div class="col-md-7">
+
+            <div class="p-4 d-flex flex-column justify-content-center h-100"
+              style="background-color:#f5e936;min-height:230px;">
+
+              <h3 class="fw-bold lh-1 display-7">
+                ARTE<br>
+                ARGENTINO
+              </h3>
+
+              <p>Identidad, memoria y cultura.</p>
+
+              <div>
+                <a href="#argentino" class="btn btn-outline-dark rounded-0 fw-bold">
+                  VER COLECCIÓN →
+                </a>
+              </div>
+
+            </div>
+
+          </div>
+
+          <div class="col-md-5">
+
+            <img src="./imagenes/arte argentino.jpg" class="w-100 h-100" style="object-fit:cover;min-height:230px;"
+              alt="Arte argentino">
+
+          </div>
+
+        </div>
+
+      </div>
+
+
+      <!-- OBRAS MAESTRAS -->
+
+      <div class="col-lg-5">
+
+        <div class="row g-0 h-100">
+
+          <div class="col-md-7">
+
+            <div class="p-4 d-flex flex-column justify-content-center h-100"
+              style="background-color:#559d9a;min-height:230px;">
+
+              <h3 class="fw-bold lh-1 display-7 text-white">
+                OBRAS<br>
+                MAESTRAS
+
+              </h3>
+
+              <p class="text-white">
+                Una mirada a todo el mundo.
+              </p>
+
+              <div>
+                <a href="#obras" class="btn btn-outline-light rounded-0 fw-bold">
+                  VER COLECCIÓN →
+                </a>
+              </div>
+
+            </div>
+
+          </div>
+
+          <div class="col-md-5">
+
+            <img src="./imagenes/internacional.jpg" class="w-100 h-100" style="object-fit:cover;min-height:230px;"
+              alt="obras maestras">
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!--  ARTE ARGENTINO  -->
+
+  <section id="argentino" class="container-fluid px-4 px-lg-5 py-5">
+
+    <h2 class="display-4 fw-bold mb-3">
+      ARTE ARGENTINO
+    </h2>
+
+    <p class="fs-5 mb-5">
+      Identidad, memoria y cultura a través de las expresiones
+      artísticas de nuestro país.
+    </p>
+
+    <div class="row g-4">
+
+      <div class="col-md-4">
+
+        <img src="./imagenes/ARTE ARGENTINO2.jpg" class="w-100" style="height:280px;object-fit:cover;"
+          alt="Pintura argentina">
+
+        <h4 class="fw-bold mt-3">MARIA ELENA WALSH</h4>
+
+        <p>
+          AUTOR: Stern Grete - 1952
+        </p>
+
+      </div>
+
+      <div class="col-md-4">
+
+        <img src="./imagenes/arte argentino3.jpg" class="w-100" style="height:280px;object-fit:cover;"
+          alt="Artistas nacionales">
+
+        <h4 class="fw-bold mt-3">LA NIÑA SENTADA</h4>
+
+        <p>
+          Schiavoni, Augusto - 1929
+        </p>
+
+      </div>
+
+      <div class="col-md-4">
+
+        <img src="./imagenes/ARTE ARGENTINO 4.jpg" class="w-100" style="height:280px;object-fit:cover;"
+          alt="Arte y cultura argentina">
+
+        <h4 class="fw-bold mt-3">LA HORA DEL ALMUERZO</h4>
+
+        <p>
+          Collivadino, Pío - 1903
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section id="obras" class="container py-5" aria-labelledby="titulo-obras">
+
+  <h2 id="titulo-obras" class="display-4 fw-bold mb-3">
+    OBRAS MAESTRAS
+  </h2>
+
+  <p class="fs-5 mb-5">
+    Un recorrido por artistas y movimientos de diferentes partes del mundo.
+  </p>
+
+  <!-- Carrusel -->
+  <div id="carrusel" class="carousel slide mx-auto w-75">
+
+    <!-- Indicadores -->
+    <div class="carousel-indicators">
+      <button type="button" data-bs-target="#carrusel" data-bs-slide-to="0"
+        class="active" aria-current="true" aria-label="Obra 1"></button>
+
+      <button type="button" data-bs-target="#carrusel" data-bs-slide-to="1"
+        aria-label="Obra 2"></button>
+
+      <button type="button" data-bs-target="#carrusel" data-bs-slide-to="2"
+        aria-label="Obra 3"></button>
+    </div>
+
+    <!-- Imágenes -->
+    <div class="carousel-inner">
+
+      <!-- Obra 1 -->
+      <div class="carousel-item active">
+        <img src="./imagenes/OBRAS MAESTRAS.jpg"
+          class="d-block w-100"
+          alt="Crucifixión de Cristo, pintura de Lucas Cranach el Viejo">
+
+        <div class="carousel-caption d-none d-md-block bg-black bg-opacity-75 rounded">
+          <h3 class="h5">Crucifixión de Cristo</h3>
+          <p>Cranach, Lucas - El Viejo - Comienzos del siglo XVI</p>
+        </div>
+      </div>
+
+      <!-- Obra 2 -->
+      <div class="carousel-item">
+        <img src="./imagenes/OBRAS MAESTRAS 2.jpg"
+          class="d-block w-100"
+          alt="Retrato de un artista con anteojos redondos trabajando en su taller">
+
+        <div class="carousel-caption d-none d-md-block bg-black bg-opacity-75 rounded">
+          <h3 class="h5">El artista en su taller</h3>
+          <p>Retrato pintado de la primera mitad del siglo XX.</p>
+        </div>
+      </div>
+
+      <!-- Obra 3 -->
+      <div class="carousel-item">
+        <img src="./imagenes/OBRAS MAESTRAS 3.jpg"
+          class="d-block w-100"
+          alt="Composición de formas geométricas y colores intensos con un reloj">
+
+        <div class="carousel-caption d-none d-md-block bg-black bg-opacity-75 rounded">
+          <h3 class="h5">Composición con reloj</h3>
+          <p>Pintura de vanguardia de formas geométricas y color.</p>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Flecha anterior -->
+    <button class="carousel-control-prev bg-dark bg-opacity-50"
+      type="button" data-bs-target="#carrusel" data-bs-slide="prev">
+      <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+      <span class="visually-hidden">Anterior</span>
+    </button>
+
+    <!-- Flecha siguiente -->
+    <button class="carousel-control-next bg-dark bg-opacity-50"
+      type="button" data-bs-target="#carrusel" data-bs-slide="next">
+      <span class="carousel-control-next-icon" aria-hidden="true"></span>
+      <span class="visually-hidden">Siguiente</span>
+    </button>
+
+  </div>
+</section>
+
+<!-- CARRUSEL TAMAÑO IMAGENES -->
+<style>
+  #carrusel .carousel-inner {
+    aspect-ratio: 4 / 3;
+  }
+
+  #carrusel .carousel-item {
+    height: 100%;
+  }
+
+  #carrusel .carousel-item img {
+    height: 100%;
+    object-fit: contain;
+  }
+</style>
+
+  <div class="px-4 px-lg-5 py-5" aria-labelledby="titulo-datos" style="background-color: #a9443e;">
+    <h2 id="titulo-datos" class="display-5 fw-bold mb-4" style="color: aliceblue;">LA COLECCIÓN EN NÚMEROS</h2>
+    <ul class="row list-unstyled g-4 mb-0">
+      <li class="col-md-4">
+        <p class="display-4 fw-bold mb-0" style="color: #f5df32;">+12.000</p>
+        <p class="fw-bold mb-0" style="color: aliceblue;">obras de arte argentino e internacional.</p>
+      </li>
+      <li class="col-md-4">
+        <p class="display-4 fw-bold mb-0" style="color: #f5df32;">S. XIV</p>
+        <p class="fw-bold mb-0" style="color: aliceblue;">es el siglo de las obras más antiguas del acervo.</p>
+      </li>
+      <li class="col-md-4">
+        <p class="display-4 fw-bold mb-0" style="color: #f5df32;">Gratis</p>
+        <p class="fw-bold mb-0" style="color: aliceblue;">la entrada al museo es libre y gratuita.</p>
+      </li>
+    </ul>
+  </div>
+
+
+  <!-- FOOTER -->
+  <footer class="text-white pt-5 pb-4" style="background-color: #1F1F1F;">
+
+    <div class="container-fluid" style="padding-left: 6%; padding-right: 6%;">
+      <div class="row g-4 pb-4">
+        <div class="col-12 col-lg-5">
+          <div class="d-flex align-items-center gap-2 mb-3">
+            <span class="fs-1 fw-bold" style="color: #a9443e;">
+              M
+            </span>
+
+            <span class="fs-5 fw-bold">
+              BELLAS ARTES
+            </span>
+          </div>
+
+          <p class="text-white-50 small">
+            Museo Nacional de Bellas Artes<br>
+            Buenos Aires, Argentina.
+          </p>
+        </div>
+
+
+        <div class="col-6 col-lg-3">
+
+          <h2 class="h6 fw-bold mb-3" style="color: #f5df32;">
+            EXPLORÁ
+          </h2>
+
+          <nav class="d-flex flex-column gap-2" aria-label="Navegación del pie de página">
+
+            <a href="index.html" class="link-light text-decoration-none">
+              Inicio
+            </a>
+
+            <a href="coleccion.html" class="link-light text-decoration-none">
+              Colección
+            </a>
+
+            <a href="agenda.html" class="link-light text-decoration-none">
+              Agenda
+            </a>
+
+            <a href="actividades.html" class="link-light text-decoration-none">
+              Actividades
+            </a>
+
+            <a href="tienda.html" class="link-light text-decoration-none">
+              Tienda
+            </a>
+
+            <a href="videos.html" class="link-light text-decoration-none">
+              Videos
+            </a>
+
+          </nav>
+
+        </div>
+
+
+        <div class="col-6 col-lg-4">
+
+          <h2 class="h6 fw-bold mb-3" style="color: #f5df32;">
+            VISITANOS
+          </h2>
+
+          <p class="mb-4">
+            Av. del Libertador 1473<br>
+            Buenos Aires, Argentina
+          </p>
+
+          <h3 class="h6 fw-bold mb-3">
+            SEGUINOS
+          </h3>
+
+          <div class="d-flex flex-column gap-2">
+
+            <a href="https://www.instagram.com/bellasartesargentina/" target="_blank" rel="noopener noreferrer"
+              class="link-light text-decoration-none">
+              Instagram ↗
+            </a>
+
+            <a href="https://www.youtube.com/@MNBAdigital" target="_blank" rel="noopener noreferrer"
+              class="link-light text-decoration-none">
+              YouTube ↗
+            </a>
+
+          </div>
+
+        </div>
+
+      </div>
+
+
+
+
+      <div class="border-top border-secondary pt-4">
+
+        <div class="d-flex flex-column flex-md-row justify-content-between align-items-md-center gap-3">
+
+
+
+          <p class="text-white-50 small mb-0">
+            © 2026 Museo Nacional de Bellas Artes.
+            Proyecto académico no oficial.
+          </p>
+
+
+
+          <p class="fw-bold small mb-0" style="color: #f5df32;">
+            EL ARTE NO SE QUEDA QUIETO.
+          </p>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </footer>
+
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js">
+  </script>
+
+</body>
+
+</html>

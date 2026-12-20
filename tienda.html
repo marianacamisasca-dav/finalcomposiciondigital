@@ -1,0 +1,702 @@
+<!doctype html>
+<html lang="es">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>MUSEO DE BELLAS ARTES</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="./css/tienda.css">
+    <link rel="icon" href="./imagenes/favicon.svg" sizes="any">
+</head>
+
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-black px-3 px-lg-4">
+        <div class="container-fluid">
+
+            <a href="index.html" class="navbar-brand d-flex align-items-center gap-2">
+
+                <span class="fw-bold fs-1" style="color: #a9443e;">
+                    M
+                </span>
+
+                <span class="fw-bold fs-5">
+                    BELLAS ARTES
+                </span>
+            </a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavAltMarkup">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse justify-content-end" id="navbarNavAltMarkup">
+
+                <div class="navbar-nav gap-lg-3 text-uppercase fw-bold">
+
+                    <a class="nav-link text-white" href="index.html">INICIO </a>
+
+                    <a class="nav-link text-white" href="coleccion.html">COLECCIÓN</a>
+
+                    <a class="nav-link text-white" href="agenda.html">AGENDA</a>
+
+                    <a class="nav-link text-white" href="actividades.html">ACTIVIDADES</a>
+
+                    <a class="nav-link active" style="color: #f5df32;" href="tienda.html">TIENDA</a>
+
+                    <a class="nav-link text-white" href="videos.html">VIDEOS</a>
+
+
+                </div>
+            </div>
+        </div>
+    </nav>
+
+
+    <!-- PORTADA -->
+    <header class="container-fluid p-0">
+
+        <section class="museo-portada d-flex align-items-end"
+            style="background-image: url('./imagenes/museo portada.jpg');">
+
+            <div class="container-fluid px-4 px-lg-5 py-4">
+
+                <p class="text-white fw-bold mb-3 museo-etiqueta">
+                    MUSEO NACIONAL DE BELLAS ARTES / BUENOS AIRES
+                </p>
+
+                <h1 class="text-white fw-bold lh-1 mb-0 museo-titulo">
+                    TIENDA <span style="color: #f5e936;">.</span>
+                </h1>
+
+            </div>
+
+        </section>
+
+    </header>
+
+
+    <!-- CARRUSEL -->
+    <div id="carouselExampleIndicators" class="carousel slide">
+        <div class="carousel-indicators">
+            <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="0" class="active"
+                aria-current="true" aria-label="Slide 1"></button>
+            <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="1"
+                aria-label="Slide 2"></button>
+            <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="2"
+                aria-label="Slide 3"></button>
+        </div>
+
+        <div class="carousel-inner">
+            <div class="carousel-item active">
+                <img src="./imagenes/CARRUSELTIENDA1.png" class="d-block w-100" alt="TOTEBAGS">
+            </div>
+
+            <div class="carousel-item">
+                <img src="./imagenes/CARRUSELTIENDA2.png" class="d-block w-100" alt="Bolsas">
+            </div>
+
+            <div class="carousel-item">
+                <img src="./imagenes/CARRUSELTIENDA3.png" class="d-block w-100" alt="Postales">
+            </div>
+        </div>
+
+        <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleIndicators"
+            data-bs-slide="prev">
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Anterior</span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleIndicators"
+            data-bs-slide="next">
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Siguiente</span>
+        </button>
+    </div>
+
+    <!-- CONTENIDO -->
+    <section class="container-fluid px-4 py-4">
+        <div class="row g-4">
+
+
+            <!-- COLUMNA DE FILTROS -->
+            <div class="col-12 col-lg-3">
+
+                <!-- BOTÓN FILTROS -->
+                <button class="btn btn-outline-dark d-lg-none mb-3" type="button" data-bs-toggle="offcanvas"
+                    data-bs-target="#menuFiltros" aria-controls="menuFiltros">
+                    FILTROS
+                </button>
+
+                <!-- PANEL LATERAL -->
+                <div class="offcanvas-lg offcanvas-start" tabindex="-1" id="menuFiltros"
+                    aria-labelledby="tituloFiltros">
+
+                    <div class="offcanvas-header">
+                        <h5 class="offcanvas-title fw-bold" id="tituloFiltros">
+                            FILTROS
+                        </h5>
+
+                        <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Cerrar">
+                        </button>
+                    </div>
+
+
+                    <div class="offcanvas-body">
+
+                        <!-- ORDENAR POR -->
+                        <div class="mb-4">
+                            <label for="ordenarPor" class="form-label fw-bold">
+                                Ordenar por
+                            </label>
+
+                            <select class="form-select" id="ordenarPor">
+                                <option>Más relevantes</option>
+                                <option>Menor precio</option>
+                                <option>Mayor precio</option>
+                            </select>
+                        </div>
+
+
+                        <!-- fILTROS -->
+                        <div class="accordion" id="filtrosTienda">
+
+
+                            <!-- FILTRO: TIPO DE PRODUCTO -->
+                            <div class="accordion-item mb-4">
+
+                                <h2 class="accordion-header">
+                                    <button class="accordion-button fw-bold" type="button" data-bs-toggle="collapse"
+                                        data-bs-target="#tipoProducto" aria-expanded="true"
+                                        aria-controls="tipoProducto">
+                                        Tipo de producto
+                                    </button>
+                                </h2>
+
+                                <div id="tipoProducto" class="accordion-collapse collapse show"
+                                    data-bs-parent="#filtrosTienda">
+
+                                    <div class="accordion-body">
+
+                                        <div class="form-check">
+                                            <input class="form-check-input" type="checkbox" id="estuches">
+                                            <label class="form-check-label" for="estuches">
+                                                Estuches
+                                            </label>
+                                        </div>
+
+                                        <div class="form-check">
+                                            <input class="form-check-input" type="checkbox" id="mousepads">
+                                            <label class="form-check-label" for="mousepads">
+                                                Mouse Pads
+                                            </label>
+                                        </div>
+
+                                        <div class="form-check">
+                                            <input class="form-check-input" type="checkbox" id="imanes">
+                                            <label class="form-check-label" for="imanes">
+                                                Imanes
+                                            </label>
+                                        </div>
+
+                                        <div class="form-check">
+                                            <input class="form-check-input" type="checkbox" id="postales">
+                                            <label class="form-check-label" for="postales">
+                                                Postales
+                                            </label>
+                                        </div>
+
+                                        <div class="form-check">
+                                            <input class="form-check-input" type="checkbox" id="pañueloschalinas">
+                                            <label class="form-check-label" for="pañueloschalinas">
+                                                Pañuelos/Chalinas
+                                            </label>
+                                        </div>
+
+                                        <div class="form-check">
+                                            <input class="form-check-input" type="checkbox" id="bolsas">
+                                            <label class="form-check-label" for="bolsas">
+                                                Bolsas
+                                            </label>
+                                        </div>
+
+                                        <div class="form-check">
+                                            <input class="form-check-input" type="checkbox" id="llaveros">
+                                            <label class="form-check-label" for="llaveros">
+                                                Llaveros
+                                            </label>
+                                        </div>
+
+                                        <div class="form-check">
+                                            <input class="form-check-input" type="checkbox" id="pines">
+                                            <label class="form-check-label" for="pines">
+                                                Pines
+                                            </label>
+                                        </div>
+
+                                        <div class="form-check">
+                                            <input class="form-check-input" type="checkbox" id="libretas">
+                                            <label class="form-check-label" for="libretas">
+                                                Libretas
+                                            </label>
+                                        </div>
+
+                                    </div>
+                                </div>
+                            </div>
+
+
+                            <!-- FILTRO: ARTISTA -->
+                            <div class="accordion-item mb-4">
+
+                                <h2 class="accordion-header">
+                                    <button class="accordion-button collapsed fw-bold" type="button"
+                                        data-bs-toggle="collapse" data-bs-target="#tipoArtista" aria-expanded="false"
+                                        aria-controls="tipoArtista">
+                                        Artista
+                                    </button>
+                                </h2>
+
+                                <div id="tipoArtista" class="accordion-collapse collapse"
+                                    data-bs-parent="#filtrosTienda">
+
+                                    <div class="accordion-body">
+
+                                        <div class="form-check">
+                                            <input class="form-check-input" type="checkbox" id="vanthielel">
+                                            <label class="form-check-label" for="vanthielel">
+                                                Van Thielel
+                                            </label>
+                                        </div>
+
+                                        <div class="form-check">
+                                            <input class="form-check-input" type="checkbox" id="lopez">
+                                            <label class="form-check-label" for="lopez">
+                                                López
+                                            </label>
+                                        </div>
+
+                                        <div class="form-check">
+                                            <input class="form-check-input" type="checkbox" id="toulouselautrec">
+                                            <label class="form-check-label" for="toulouselautrec">
+                                                Toulouse Lautrec
+                                            </label>
+                                        </div>
+
+                                        <div class="form-check">
+                                            <input class="form-check-input" type="checkbox" id="vanbalen">
+                                            <label class="form-check-label" for="vanbalen">
+                                                Van Balen
+                                            </label>
+                                        </div>
+
+                                        <div class="form-check">
+                                            <input class="form-check-input" type="checkbox" id="malharro">
+                                            <label class="form-check-label" for="malharro">
+                                                Malharro
+                                            </label>
+                                        </div>
+
+                                        <div class="form-check">
+                                            <input class="form-check-input" type="checkbox" id="precolombino">
+                                            <label class="form-check-label" for="precolombino">
+                                                Arte Precolombino
+                                            </label>
+                                        </div>
+
+                                        <div class="form-check">
+                                            <input class="form-check-input" type="checkbox" id="gauguin">
+                                            <label class="form-check-label" for="gauguin">
+                                                Gauguin
+                                            </label>
+                                        </div>
+
+                                        <div class="form-check">
+                                            <input class="form-check-input" type="checkbox" id="janbrueghel">
+                                            <label class="form-check-label" for="janbrueghel">
+                                                Jan Brueghel
+                                            </label>
+                                        </div>
+
+                                        <div class="form-check">
+                                            <input class="form-check-input" type="checkbox" id="kandinsky">
+                                            <label class="form-check-label" for="kandinsky">
+                                                Kandinsky
+                                            </label>
+                                        </div>
+
+                                        <div class="form-check">
+                                            <input class="form-check-input" type="checkbox" id="oostsanen">
+                                            <label class="form-check-label" for="oostsanen">
+                                                Oostsanen
+                                            </label>
+                                        </div>
+
+                                    </div>
+                                </div>
+                            </div>
+
+
+                            <!-- FILTRO: PRECIO -->
+                            <div class="accordion-item mb-4">
+
+                                <h2 class="accordion-header">
+                                    <button class="accordion-button collapsed fw-bold" type="button"
+                                        data-bs-toggle="collapse" data-bs-target="#filtroPrecio" aria-expanded="false"
+                                        aria-controls="filtroPrecio">
+                                        Precio
+                                    </button>
+                                </h2>
+
+                                <div id="filtroPrecio" class="accordion-collapse collapse"
+                                    data-bs-parent="#filtrosTienda">
+
+                                    <div class="accordion-body">
+
+                                        <label for="precioMin" class="form-label">
+                                            Desde
+                                        </label>
+
+                                        <div class="input-group mb-3">
+                                            <span class="input-group-text">$</span>
+                                            <input type="number" class="form-control" id="precioMin"
+                                                placeholder="Mínimo">
+                                        </div>
+
+                                        <label for="precioMax" class="form-label">
+                                            Hasta
+                                        </label>
+
+                                        <div class="input-group">
+                                            <span class="input-group-text">$</span>
+                                            <input type="number" class="form-control" id="precioMax"
+                                                placeholder="Máximo">
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+
+
+            <!-- COLUMNA PRODUCTOS -->
+            <div class="col-12 col-lg-9">
+                <div class="row row-cols-2 row-cols-md-3 row-cols-xl-4 g-4">
+
+                    <!-- CARDS VISIBLES -->
+                    <!-- CARD 1 -->
+                    <div class="col">
+                        <div class="card">
+                            <img src="./imagenes/TIENDACARD1.png" class="card-img-top tienda-img"
+                                alt="Estuche Van Thielen">
+                            <div class="card-body text-center">
+                                <p class="card-text mb-1">Estuche Van Thielen</p>
+                                <h5 class="card-title mb-3">$18.000</h5>
+                                <a href="#" class="btn btn-agregar-carrito rounded-0 fw-bold px-2 py-2">AGREGAR AL
+                                    CARRITO</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- CARD 2 -->
+                    <div class="col">
+                        <div class="card">
+                            <img src="./imagenes/TIENDACARD2.png" class="card-img-top tienda-img"
+                                alt="postal van balen y jan brueghel">
+                            <div class="card-body text-center">
+                                <p class="card-text mb-1">Postal Van Balen y Jan Brueghel</p>
+                                <h5 class="card-title mb-3">$2.000</h5>
+                                <a href="#" class="btn btn-agregar-carrito rounded-0 fw-bold px-2 py-2">AGREGAR AL
+                                    CARRITO</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- CARD 3 -->
+                    <div class="col">
+                        <div class="card">
+                            <img src="./imagenes/TIENDACARD3.png" class="card-img-top tienda-img" alt="mousepad lopez">
+                            <div class="card-body text-center">
+                                <p class="card-text mb-1">Mouse Pad López</p>
+                                <h5 class="card-title mb-3">$15.000</h5>
+                                <a href="#" class="btn btn-agregar-carrito rounded-0 fw-bold px-2 py-2">AGREGAR AL
+                                    CARRITO</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- CARD 4 -->
+                    <div class="col">
+                        <div class="card">
+                            <img src="./imagenes/TIENDACARD4.png" class="card-img-top tienda-img"
+                                alt="chalina malharro">
+                            <div class="card-body text-center">
+                                <p class="card-text mb-1">Chalina Malharro</p>
+                                <h5 class="card-title mb-3">$35.000</h5>
+                                <a href="#" class="btn btn-agregar-carrito rounded-0 fw-bold px-2 py-2">AGREGAR AL
+                                    CARRITO</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- CARD 5 -->
+                    <div class="col">
+                        <div class="card">
+                            <img src="./imagenes/TIENDACARD5.png" class="card-img-top tienda-img"
+                                alt="pañuelo van thielen">
+                            <div class="card-body text-center">
+                                <p class="card-textn mb-1">Pañuelo Van Thielel</p>
+                                <h5 class="card-title mb-3">$35.000</h5>
+                                <a href="#" class="btn btn-agregar-carrito rounded-0 fw-bold px-2 py-2">AGREGAR AL
+                                    CARRITO</a>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- CARD 6 -->
+                    <div class="col">
+                        <div class="card">
+                            <img src="./imagenes/TIENDACARD6.png" class="card-img-top tienda-img"
+                                alt="imán con marco gauguin">
+                            <div class="card-body text-center">
+                                <p class="card-text mb-1">Imán con marco Gauguin</p>
+                                <h5 class="card-title mb-3">$12.000</h5>
+                                <a href="#" class="btn btn-agregar-carrito rounded-0 fw-bold px-2 py-2">AGREGAR AL
+                                    CARRITO</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- CARD 7 -->
+                    <div class="col">
+                        <div class="card">
+                            <img src="./imagenes/TIENDACARD7.png" class="card-img-top tienda-img"
+                                alt="bolsa toulose lautrec">
+                            <div class="card-body text-center">
+                                <p class="card-text mb-1">Bolsa Toulouse Lautrec</p>
+                                <h5 class="card-title mb-3">$27.000</h5>
+                                <a href="#" class="btn btn-agregar-carrito rounded-0 fw-bold px-2 py-2">AGREGAR AL
+                                    CARRITO</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- CARD 8 -->
+                    <div class="col">
+                        <div class="card">
+                            <img src="./imagenes/TIENDACARD9.png" class="card-img-top tienda-img"
+                                alt="imán máscara precolombina">
+                            <div class="card-body text-center">
+                                <p class="card-text mb-1">Imán Máscara Precolombina</p>
+                                <h5 class="card-title mb-3">$6.000</h5>
+                                <a href="#" class="btn btn-agregar-carrito rounded-0 fw-bold px-2 py-2">AGREGAR AL
+                                    CARRITO</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- CARDS OCULTAS -->
+                <div class="collapse" id="masProductos">
+
+                    <div class="row row-cols-2 row-cols-md-3 row-cols-xl-4 g-4 mt-1">
+                        <!-- CARD 9 -->
+                        <div class="col">
+                            <div class="card">
+                                <img src="./imagenes/TIENDACARD8.png" class="card-img-top tienda-img"
+                                    alt="llavero kandinsky">
+                                <div class="card-body text-center">
+                                    <p class="card-text mb-1">Llavero Kandinsky</p>
+                                    <h5 class="card-title mb-3">$9.000</h5>
+                                    <a href="#" class="btn btn-agregar-carrito rounded-0 fw-bold px-2 py-2">AGREGAR AL
+                                        CARRITO</a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- CARD 10 -->
+                        <div class="col">
+                            <div class="card">
+                                <img src="./imagenes/TIENDACARD10.webp" class="card-img-top tienda-img"
+                                    alt="libreta toulose lautrec">
+                                <div class="card-body text-center">
+                                    <p class="card-text mb-1">Libreta Toulouse Lautrec</p>
+                                    <h5 class="card-title mb-3">$7.000</h5>
+                                    <a href="#" class="btn btn-agregar-carrito rounded-0 fw-bold px-2 py-2">AGREGAR AL
+                                        CARRITO</a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- CARD 11 -->
+                        <div class="col">
+                            <div class="card">
+                                <img src="./imagenes/TIENDACARD11.png" class="card-img-top tienda-img"
+                                    alt="pañuelo oostsanen">
+                                <div class="card-body text-center">
+                                    <p class="card-text mb-1">Pañuelo Oostsanen</p>
+                                    <h5 class="card-title mb-3">$35.000</h5>
+                                    <a href="#" class="btn btn-agregar-carrito rounded-0 fw-bold px-2 py-2">AGREGAR AL
+                                        CARRITO</a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- CARD 12 -->
+                        <div class="col">
+                            <div class="card">
+                                <img src="./imagenes/TIENDACARD12.png" class="card-img-top tienda-img"
+                                    alt="pin kandinsky">
+                                <div class="card-body text-center">
+                                    <p class="card-text mb-1">Pin Kandinsky</p>
+                                    <h5 class="card-title mb-3">$8.000</h5>
+                                    <a href="#" class="btn btn-agregar-carrito rounded-0 fw-bold px-2 py-2">AGREGAR AL
+                                        CARRITO</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- BOTÓN -->
+                <div class="text-center mt-4">
+                    <button class="btn btn-outline-dark rounded-0" type="button" data-bs-toggle="collapse"
+                        data-bs-target="#masProductos" aria-expanded="false" aria-controls="masProductos">
+                        MOSTRAR MÁS
+                    </button>
+                </div>
+
+            </div>
+
+    </section>
+
+
+    <!-- FOOTER -->
+    <footer class="text-white pt-5 pb-4" style="background-color: #1F1F1F;">
+
+        <div class="container-fluid" style="padding-left: 6%; padding-right: 6%;">
+            <div class="row g-4 pb-4">
+                <div class="col-12 col-lg-5">
+                    <div class="d-flex align-items-center gap-2 mb-3">
+                        <span class="fs-1 fw-bold" style="color: #a9443e;">
+                            M
+                        </span>
+
+                        <span class="fs-5 fw-bold">
+                            BELLAS ARTES
+                        </span>
+                    </div>
+
+                    <p class="text-white-50 small">
+                        Museo Nacional de Bellas Artes<br>
+                        Buenos Aires, Argentina.
+                    </p>
+                </div>
+
+
+                <div class="col-6 col-lg-3">
+
+                    <h2 class="h6 fw-bold mb-3" style="color: #f5df32;">
+                        EXPLORÁ
+                    </h2>
+
+                    <nav class="d-flex flex-column gap-2" aria-label="Navegación del pie de página">
+
+                        <a href="index.html" class="link-light text-decoration-none">
+                            Inicio
+                        </a>
+
+                        <a href="coleccion.html" class="link-light text-decoration-none">
+                            Colección
+                        </a>
+
+                        <a href="agenda.html" class="link-light text-decoration-none">
+                            Agenda
+                        </a>
+
+                        <a href="actividades.html" class="link-light text-decoration-none">
+                            Actividades
+                        </a>
+
+                        <a href="tienda.html" class="link-light text-decoration-none">
+                            Tienda
+                        </a>
+
+                        <a href="videos.html" class="link-light text-decoration-none">
+                            Videos
+                        </a>
+
+                    </nav>
+
+                </div>
+
+
+                <div class="col-6 col-lg-4">
+
+                    <h2 class="h6 fw-bold mb-3" style="color: #f5df32;">
+                        VISITANOS
+                    </h2>
+
+                    <p class="mb-4">
+                        Av. del Libertador 1473<br>
+                        Buenos Aires, Argentina
+                    </p>
+
+                    <h3 class="h6 fw-bold mb-3">
+                        SEGUINOS
+                    </h3>
+
+                    <div class="d-flex flex-column gap-2">
+
+                        <a href="https://www.instagram.com/bellasartesargentina/" target="_blank"
+                            rel="noopener noreferrer" class="link-light text-decoration-none">
+                            Instagram ↗
+                        </a>
+
+                        <a href="https://www.youtube.com/@MNBAdigital" target="_blank" rel="noopener noreferrer"
+                            class="link-light text-decoration-none">
+                            YouTube ↗
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+
+
+            <div class="border-top border-secondary pt-4">
+
+                <div class="d-flex flex-column flex-md-row justify-content-between align-items-md-center gap-3">
+
+
+
+                    <p class="text-white-50 small mb-0">
+                        © 2026 Museo Nacional de Bellas Artes.
+                        Proyecto académico no oficial.
+                    </p>
+
+
+
+                    <p class="fw-bold small mb-0" style="color: #f5df32;">
+                        EL ARTE NO SE QUEDA QUIETO.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </footer>
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js">
+    </script>
+
+</body>
+
+</html>

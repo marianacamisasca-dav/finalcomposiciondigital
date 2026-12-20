@@ -1,0 +1,22 @@
+/* TIENDA */
+.tienda-img {
+    width: 100%;
+    height: 200px;
+    object-fit: contain;
+}
+
+.btn-agregar-carrito {
+    background-color: #f5e936;
+    color: black;
+}
+
+.btn-agregar-carrito:hover {
+    background-color: black;
+    color: white;;
+}
+
+@media (min-width: 992px) {
+    .offcanvas-lg .offcanvas-body {
+        display: block;
+    }
+}
